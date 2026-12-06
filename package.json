@@ -9,15 +9,15 @@
     "bugs": "https://github.com/Nerivec/ember-zli/issues",
     "dependencies": {
         "@inquirer/prompts": "^8.8.1",
-        "@oclif/core": "^5.1.12",
+        "@oclif/core": "^5.1.15",
         "@oclif/plugin-help": "^7.0.10",
         "@oclif/plugin-not-found": "^4.0.7",
         "@oclif/plugin-version": "^3.0.11",
         "bonjour-service": "^1.4.4",
         "cli-progress": "^3.12.0",
         "winston": "^3.19.0",
-        "zigbee-herdsman": "^11.2.5",
-        "zigbee-on-host": "^0.3.2"
+        "zigbee-herdsman": "^11.3.0",
+        "zigbee-on-host": "^0.3.3"
     },
     "devDependencies": {
         "@biomejs/biome": "^2.6.4",
