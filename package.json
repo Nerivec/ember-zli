@@ -9,7 +9,7 @@
     "bugs": "https://github.com/Nerivec/ember-zli/issues",
     "dependencies": {
         "@inquirer/prompts": "^9.0.0",
-        "@oclif/core": "^5.1.17",
+        "@oclif/core": "^5.1.18",
         "@oclif/plugin-help": "^7.0.13",
         "@oclif/plugin-not-found": "^4.0.7",
         "@oclif/plugin-version": "^3.0.14",
